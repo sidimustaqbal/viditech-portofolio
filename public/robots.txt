@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viditech.web.id/sitemap.xml
